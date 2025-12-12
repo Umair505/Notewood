@@ -1,0 +1,8 @@
+1->npm install firebase
+2->npm install -g firebase-tools
+3->firebase login
+
+
+optional
+4->firebase init
+5->firebase deploy
